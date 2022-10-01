@@ -5,7 +5,7 @@ To-Do for pushbell
 * land
 * * batch floor tile in scene //
 * * set bounding box to prevent object from exiting outward
-* * match axis to server axis and adjust camera//
+* * match axis to server axis and adjust camera -> xz axis
 * object
 * * adjust camera to show as 3D
 * * substitute projectile object to 3D object
