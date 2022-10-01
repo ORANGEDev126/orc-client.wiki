@@ -12,3 +12,4 @@ To-Do for pushbell
 * * set character by market asset to show rotation and attack motion
 * * * learn animator controller
 * * * make animator controller to control idle, move, attack, defence action 
+* * play animation for attack and hit(knock back)
