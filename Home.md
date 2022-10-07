@@ -8,11 +8,14 @@ To-Do for pushbell
 * * match axis to server axis and adjust camera -> xz axis //
 * object
 * * adjust camera to show as 3D //
-* * substitute projectile object to 3D object
+* * substitute projectile object to 3D object / set sphere object 
 * * set character by market asset to show rotation and attack motion//
 * * * learn animator controller//
 * * * make animator controller to control idle, move, attack, defence action/ just idle, move, attack 
-* * play animation for attack and hit(knock back) / just attack
-* * improve attack logic
+* * play animation for attack and hit(knock back) + launch projectile animation / just attack
+* * improve attack logic //
+* * improve moving logic
+* * * Mathf.SmoothStep
+* * * change coroutine to character update loop 
 * resource
 * * arrange resource hierachy
