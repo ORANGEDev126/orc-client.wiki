@@ -17,5 +17,8 @@ To-Do for pushbell
 * * improve moving logic// bug fix
 * * * Mathf.SmoothStep//
 * * * change coroutine to character update loop// maintain this spec 
+* * implement defence action
+* * * Add defence button on right joystick
+* * * add defence action in character animator
 * resource
 * * arrange resource hierachy
