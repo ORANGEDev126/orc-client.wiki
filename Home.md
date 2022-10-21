@@ -18,7 +18,8 @@ To-Do for pushbell
 * * * Mathf.SmoothStep//
 * * * change coroutine to character update loop// maintain this spec 
 * * implement defence action
-* * * Add defence button on right joystick
+* * * Add defence button on right joystick//
+* * * * bug) after sending defence request, my character is blocked for moving, attacking. -> not receive response
 * * * add defence action in character animator
 * resource
 * * arrange resource hierachy
