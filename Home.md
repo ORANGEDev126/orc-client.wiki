@@ -11,8 +11,8 @@ To-Do for pushbell
 * * substitute projectile object to 3D object / set sphere object //
 * * set character by market asset to show rotation and attack motion//
 * * * learn animator controller//
-* * * make animator controller to control idle, move, attack, defence action/ just idle, move, attack 
-* * play animation for attack and hit(knock back) + launch projectile animation / just attack
+* * * make animator controller to control idle, move, attack, defence action/ just idle, move, attack  //
+* * play animation for attack and hit(knock back) + launch projectile animation / just attack //
 * * improve attack logic //
 * * improve moving logic// bug fix
 * * * Mathf.SmoothStep//
@@ -20,6 +20,8 @@ To-Do for pushbell
 * * implement defence action
 * * * Add defence button on right joystick//
 * * * * bug) after sending defence request, my character is blocked for moving, attacking. -> not receive response
-* * * add defence action in character animator
+* * * add defence action in character animator //
 * resource
 * * arrange resource hierachy
+* research
+* * improve effeciency for animator, mecanim
