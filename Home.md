@@ -25,3 +25,4 @@ To-Do for pushbell
 * * arrange resource hierachy
 * research
 * * improve effeciency for animator, mecanim
+* * about Monobehaviour class
