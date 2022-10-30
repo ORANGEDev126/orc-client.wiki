@@ -14,12 +14,12 @@ To-Do for pushbell
 * * * make animator controller to control idle, move, attack, defence action/ just idle, move, attack  //
 * * play animation for attack and hit(knock back) + launch projectile animation / just attack //
 * * improve attack logic //
-* * improve moving logic// bug fix
+* * improve moving logic//
 * * * Mathf.SmoothStep//
 * * * change coroutine to character update loop// maintain this spec 
 * * implement defence action
 * * * Add defence button on right joystick//
-* * * * bug) after sending defence request, my character is blocked for moving, attacking. -> not receive response
+* * * * bug) after sending defence request, my character is blocked for moving, attacking. -> not receive response // (Update protobuf in cloud server)
 * * * add defence action in character animator //
 * resource
 * * arrange resource hierachy
