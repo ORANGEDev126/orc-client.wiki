@@ -14,6 +14,7 @@ To-Do for pushbell
 * * * make animator controller to control idle, move, attack, defence action/ just idle, move, attack  //
 * * play animation for attack and hit(knock back) + launch projectile animation / just attack //
 * * improve attack logic //
+* * * when character is hit, smoothdamp cant get correct point
 * * improve moving logic//
 * * * Mathf.SmoothStep//
 * * * change coroutine to character update loop// maintain this spec 
