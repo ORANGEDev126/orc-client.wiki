@@ -22,6 +22,9 @@ To-Do for pushbell
 * * * Add defence button on right joystick//
 * * * * bug) after sending defence request, my character is blocked for moving, attacking. -> not receive response // (Update protobuf in cloud server)
 * * * add defence action in character animator //
+* ui
+* * show hp bar on character
+* * * https://forum.unity.com/threads/2d-ui-healthbar-follow-player.708962/
 * resource
 * * arrange resource hierachy
 * research
