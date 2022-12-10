@@ -13,3 +13,4 @@ research
 * authentication -> OAuth
 * * Google Auth
 * * Facebook, apple, ...
+* google adsense, market payment
