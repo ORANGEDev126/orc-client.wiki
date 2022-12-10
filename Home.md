@@ -2,8 +2,6 @@ Welcome to the orc-client wiki!
 
 remained issue
 * batch tile and wall in world
-* throw character when it is hit
-* show hp bar on character head
 * arrange resources
 
 next to do
@@ -13,7 +11,11 @@ next to do
 * * * show canvas hp ui
 * * * adjust ui position on character head position
 * * * get hp infomation from character object and match it in hp ui
+* after login, make matching room -> gameplay -> save result
 
 research
 * improve effeciency for animator, mecanim
 * about Monobehaviour class
+* authentication -> OAuth
+* * Google Auth
+* * Facebook, apple, ...
