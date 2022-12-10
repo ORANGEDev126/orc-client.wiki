@@ -14,4 +14,5 @@ research
 * * Google Auth
 * * Facebook, apple, ...
 * google adsense, google in-app billing system
-* * https://developer.android.com/google/play/billing/unity?hl=ko
+* * google ad : https://developers.google.com/admob/unity/quick-start
+* * google billing : https://developer.android.com/google/play/billing/unity?hl=ko
