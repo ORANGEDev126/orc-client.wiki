@@ -16,3 +16,4 @@ research
 * google adsense, google in-app billing system
 * * google ad : https://developers.google.com/admob/unity/quick-start
 * * google billing : https://developer.android.com/google/play/billing/unity?hl=ko
+* * unity web requester : https://docs.unity3d.com/Manual/UnityWebRequest.html
