@@ -13,4 +13,5 @@ research
 * authentication -> OAuth
 * * Google Auth
 * * Facebook, apple, ...
-* google adsense, market payment
+* google adsense, google in-app billing system
+* * https://developer.android.com/google/play/billing/unity?hl=ko
