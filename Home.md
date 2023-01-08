@@ -19,3 +19,4 @@ research
 * first Naver
 * * https://developers.naver.com/docs/login/overview/overview.md
 * unity web requester : https://docs.unity3d.com/Manual/UnityWebRequest.html
+* * research web browser in unity
