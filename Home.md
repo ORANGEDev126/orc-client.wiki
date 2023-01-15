@@ -20,3 +20,7 @@ research
 * * https://developers.naver.com/docs/login/overview/overview.md
 * unity web requester : https://docs.unity3d.com/Manual/UnityWebRequest.html
 * * research web browser in unity
+* * * for desktop < https://github.com/Voltstro-Studios/UnityWebBrowser >
+* * * * if mobile is available chromium, this project will be able to play in mobile
+* * * * to develop my project, this project may be better than below project for mobile by testing
+* * * for mobile < https://github.com/gree/unity-webview >
